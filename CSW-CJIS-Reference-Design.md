@@ -810,7 +810,7 @@ auditor as one.
 - [CISA ZTMM v2.0](https://github.com/chandrapati/CSW-CISA-ZTMM-Reference-Design) — frequently paired with CJIS by agencies pursuing zero trust alongside compliance.
 - [NIST CSF 2.0](https://github.com/chandrapati/CSW-CSF-Reference-Design) — the governance wrapper many state agencies use above CJIS.
 - [CIS Controls v8.1](https://github.com/chandrapati/CSW-CIS-Reference-Design) — IG1/IG2 safeguards map closely to the Priority 1 set and suit smaller agencies.
-- [FIPS 140](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/FIPS-140/CSW-FIPS-Technical-Runbook.md) — the cryptographic-module requirement referenced in §7.2.
+- [FIPS 140](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/FIPS-140/CSW-FIPS-Reference-Design.md) — the cryptographic-module requirement referenced in §7.2.
 
 ---
 
@@ -836,4 +836,4 @@ This repository is for informational and planning purposes. It is **not** legal,
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
